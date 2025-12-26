@@ -1,0 +1,14 @@
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.AssemblyInfoInputs.cache
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.AssemblyInfo.cs
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.csproj.CoreCompileInputs.cache
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\bin\Debug\net10.0\Pyramid.exe
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\bin\Debug\net10.0\Pyramid.deps.json
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\bin\Debug\net10.0\Pyramid.runtimeconfig.json
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\bin\Debug\net10.0\Pyramid.dll
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\bin\Debug\net10.0\Pyramid.pdb
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.dll
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\refint\Pyramid.dll
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.pdb
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\Pyramid.genruntimeconfig.cache
+D:\DotNetDevelopment\C#\selfPractice\src\Pyramid\obj\Debug\net10.0\ref\Pyramid.dll
